@@ -1,115 +1,123 @@
 {
   "id": "backstop_default",
   "viewports": [
-      {
-          "label": "desktop",
-          "width": 1920,
-          "height": 1080
-        }
+    {
+      "label": "desktop",
+      "width": 1920,
+      "height": 1080
+    }
   ],
   "onBeforeScript": "puppet/onBefore.js",
   "onReadyScript": "puppet/onReady.js",
   "scenarios": [
-      {
-          "label": "Home",
-          "url": "https://www.nsta.org/",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Bookstore",
-          "url": "https://www.nsta.org/bookstore",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/bookstore",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Conferences and Events",
-          "url": "https://www.nsta.org/conferences-events",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/conferences-events",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Professional Learning",
-          "url": "https://www.nsta.org/professional-learning",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/professional-learning",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Science Standards",
-          "url": "https://www.nsta.org/science-standards",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/science-standards",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Biology",
-          "url": "https://www.nsta.org/topics/biology",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/topics/biology",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Science Scope March 2020",
-          "url": "https://www.nsta.org/science-scope-march-2020",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/science-scope-march-2020",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "After School STEAM Club",
-          "url": "https://www.nsta.org/after-school-steam-club-connects-botany-art-and-gaming",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/after-school-steam-club-connects-botany-art-and-gaming",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Daily Do",
-          "url": "https://www.nsta.org/daily-do",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/daily-do",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Overview",
-          "url": "https://www.nsta.org/overview",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/overview",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      },
-      {
-          "label": "Lesson Plan",
-          "url": "https://www.nsta.org/lesson-plan/why-are-there-fish-desert",
-          "referenceUrl": "https://mu-110326-nsta.pantheonsite.io/lesson-plan/why-are-there-fish-desert",
-          "delay": 3000,
-          "misMatchThreshold": 0.1,
-          "requireSameDimensions": false
-      }
+    {
+      "label": "Home",
+      "url": "https://www.nsta.org/",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false,
+      "hideSelectors": [
+        "section.hero",
+        ".slider-holder"
+      ]
+    },
+    {
+      "label": "Bookstore",
+      "url": "https://www.nsta.org/bookstore",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/bookstore",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Conferences and Events",
+      "url": "https://www.nsta.org/conferences-events",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/conferences-events",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Professional Learning",
+      "url": "https://www.nsta.org/professional-learning",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/professional-learning",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Science Standards",
+      "url": "https://www.nsta.org/science-standards",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/science-standards",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Biology",
+      "url": "https://www.nsta.org/topics/biology",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/topics/biology",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Science Scope March 2020",
+      "url": "https://www.nsta.org/science-scope-march-2020",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/science-scope-march-2020",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "After School STEAM Club",
+      "url": "https://www.nsta.org/after-school-steam-club-connects-botany-art-and-gaming",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/after-school-steam-club-connects-botany-art-and-gaming",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Daily Do",
+      "url": "https://www.nsta.org/daily-do",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/daily-do",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Overview",
+      "url": "https://www.nsta.org/overview",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/overview",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "Lesson Plan",
+      "url": "https://www.nsta.org/lesson-plan/why-are-there-fish-desert",
+      "referenceUrl": "https://mu-121526-nsta.pantheonsite.io/lesson-plan/why-are-there-fish-desert",
+      "delay": 3000,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    }
   ],
   "paths": {
-      "bitmaps_reference": "backstop_data/bitmaps_reference",
-      "bitmaps_mu-110326": "backstop_data/bitmaps_mu-110326",
-      "engine_scripts": "backstop_data/engine_scripts",
-      "html_report": "backstop_data/html_report",
-      "ci_report": "backstop_data/ci_report"
+    "bitmaps_reference": "backstop_data/bitmaps_reference",
+    "bitmaps_mu-121526": "backstop_data/bitmaps_mu-121526",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/html_report",
+    "ci_report": "backstop_data/ci_report"
   },
-  "report": ["browser"],
+  "report": [
+    "browser"
+  ],
   "engine": "puppeteer",
   "engineOptions": {
-      "args": ["--no-sandbox"]
+    "args": [
+      "--no-sandbox"
+    ]
   },
   "asyncCaptureLimit": 5,
   "asyncCompareLimit": 50,
