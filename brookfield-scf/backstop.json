@@ -1,0 +1,43 @@
+{
+  "id": "backstop_default",
+  "viewports": [
+    {
+      "label": "desktop",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "onBeforeScript": "puppet/onBefore.js",
+  "onReadyScript": "puppet/onReady.js",
+  "scenarios": [
+    { "label": "Homepage", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/", "referenceUrl": "https://osc.brookfield.com/" },
+    { "label": "About Overview", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/about/overview", "referenceUrl": "https://osc.brookfield.com/about/overview" },
+    { "label": "Oaktree Advantage", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/about/oaktree-advantage", "referenceUrl": "https://osc.brookfield.com/about/oaktree-advantage" },
+    { "label": "Leadership", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/about/leadership", "referenceUrl": "https://osc.brookfield.com/about/leadership" },
+    { "label": "Matthew Stewart", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/about/leadership/matthew-stewart", "referenceUrl": "https://osc.brookfield.com/about/leadership/matthew-stewart" },
+    { "label": "Insights", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/insights", "referenceUrl": "https://osc.brookfield.com/insights" },
+    { "label": "Product Literature", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/product-literature", "referenceUrl": "https://osc.brookfield.com/product-literature" },
+    { "label": "Communications SEC Filings", "url": "https://mu-121726-brookfield-oaktree-scf.pantheonsite.io/communications-sec-filings#navigation", "referenceUrl": "https://osc.brookfield.com/communications-sec-filings#navigation" }
+  ],
+  "paths": {
+    "bitmaps_reference": "backstop_data/bitmaps_reference",
+    "bitmaps_test": "backstop_data/bitmaps_test",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/html_report",
+    "ci_report": "backstop_data/ci_report",
+    "cookiePath": "backstop_data/engine_scripts/cookies.json"
+  },
+  "report": ["browser"],
+  "engine": "puppeteer",
+  "engineOptions": {
+    "args": ["--no-sandbox", "--disable-gpu"],
+    "headless": "shell",
+    "timeout": 0
+  },
+  "selectors": ["document"],
+  "asyncCaptureLimit": 5,
+  "asyncCompareLimit": 50,
+  "requireSameDimensions": false,
+  "debug": false,
+  "debugWindow": false
+}
